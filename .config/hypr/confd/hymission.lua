@@ -24,6 +24,9 @@ if hl.plugin.hymission then
         window_decoration_enabled = 0,
         show_focus_indicator = 1,
         focus_selected_color = "rgba(" .. colors.primary .. "ee)",
+
+        -- workspace_strip_force_show = 1,
+        -- backdrop_blur = 1,
       }
     }
   })

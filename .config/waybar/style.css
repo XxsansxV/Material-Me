@@ -139,8 +139,8 @@ button:hover {
 #battery:hover,
 #custom-dnd:hover,
 #custom-media:hover,
-box:hover > #custom-dnd,
-box:hover > #custom-media,
+box:hover>#custom-dnd,
+box:hover>#custom-media,
 #clock:hover {
   background-color: @secondary;
   color: @surface_container;
@@ -221,7 +221,7 @@ label:focus {
 }
 
 #custom-swaydim:hover,
-box:hover > #custom-swaydim {
+box:hover>#custom-swaydim {
   background-color: @secondary;
   color: @surface_container;
   transition: background-color 200ms ease-in-out, color 200ms ease-in-out;
@@ -230,7 +230,7 @@ box:hover > #custom-swaydim {
 /* `box:hover > #custom-swaydim` outranks plain `.dimmed`, so restate the
    dimmed style with the hovered-parent selector to keep it visible on hover. */
 #custom-swaydim.dimmed,
-box:hover > #custom-swaydim.dimmed {
+box:hover>#custom-swaydim.dimmed {
   background-color: @tertiary;
   color: @surface_container;
 }
@@ -243,7 +243,7 @@ box:hover > #custom-swaydim.dimmed {
 }
 
 #custom-power:hover,
-box:hover > #custom-power {
+box:hover>#custom-power {
   color: inherit;
   background-color: @surface_container_highest;
 }

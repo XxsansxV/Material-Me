@@ -93,7 +93,6 @@
     "warp-on-scroll": false,
     "on-scroll-up": "hyprctl dispatch 'hl.dsp.focus({workspace=\"e+1\"})'",
     "on-scroll-down": "hyprctl dispatch 'hl.dsp.focus({workspace=\"e-1\"})'",
-    "on-click": "activate",
     // "on-click": "hyprctl eval 'hl.dispatch(hl.dsp.focus({ workspace = \"{id}\"}))'",
     "format": "{name}"
     // "format-icons": {
